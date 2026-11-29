@@ -6,6 +6,12 @@ All notable changes are listed here. The format is based on
 
 ## [Unreleased]
 
+### Fixed
+
+- Dashboard cards now fill whole rows in the sections view instead of leaving an
+  empty band below the card; the leftover space shows extra event or table rows.
+- Match card: the kick-off time is no longer cut off by a long stadium name.
+
 ### Planned
 
 - Line-ups before kick-off.

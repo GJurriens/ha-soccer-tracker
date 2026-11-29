@@ -111,6 +111,16 @@ const BASE_STYLE = `
 /* Match card                                                          */
 /* ------------------------------------------------------------------ */
 
+// Sections view: a grid row is 56 px with 8 px gaps. Cards take whole rows and use
+// the space left over for extra event/table rows, so they end exactly on the grid.
+const GRID_ROW = 56;
+const GRID_GAP = 8;
+function gridFit(minHeight, rowPx) {
+  const rows = Math.max(1, Math.ceil((minHeight + GRID_GAP) / (GRID_ROW + GRID_GAP)));
+  const height = rows * (GRID_ROW + GRID_GAP) - GRID_GAP;
+  return { rows, height, extra: Math.floor((height - minHeight) / rowPx) };
+}
+
 const ROW = 22;          // px per event row
 const FIXED = 224;       // px for padding, competition, teams, info, live header, dots
 
@@ -142,8 +152,18 @@ class SoccerTrackerMatchCard extends HTMLElement {
     this._render();
   }
 
+  get _fit() {
+    const events = Math.max(0, Number(this._config.events) || 0);
+    return gridFit(FIXED + events * ROW + (this._config.title ? 28 : 0), ROW);
+  }
+
   get _height() {
-    return FIXED + Math.max(0, Number(this._config.events) || 0) * ROW + (this._config.title ? 28 : 0);
+    return this._fit.height;
+  }
+
+  /** Event rows shown: the configured number plus what fits in the leftover space. */
+  get _eventRows() {
+    return Math.max(0, Number(this._config.events) || 0) + this._fit.extra;
   }
 
   getCardSize() {
@@ -151,7 +171,7 @@ class SoccerTrackerMatchCard extends HTMLElement {
   }
 
   getGridOptions() {
-    const rows = Math.ceil((this._height + 8) / 64);
+    const { rows } = this._fit;
     return { rows, min_rows: rows, max_rows: rows, columns: 12, min_columns: 6 };
   }
 
@@ -272,7 +292,7 @@ class SoccerTrackerMatchCard extends HTMLElement {
         <div class="name">${esc(a[`${side}_team`])}</div>
       </div>`;
 
-    const n = Math.max(0, Number(this._config.events) || 0);
+    const n = this._eventRows;
     let status = `<div class="status muted">${esc(t.not_started)}</div>`;
     let rows = "";
     if (started) {
@@ -298,8 +318,8 @@ class SoccerTrackerMatchCard extends HTMLElement {
           ${team("away")}
         </div>
         <div class="info muted">
-          <span><ha-icon icon="mdi:calendar-clock"></ha-icon>${esc(formatKickoff(hass, a.kickoff, a.kickoff_confirmed !== false, t))}</span>
-          ${location ? `<span><ha-icon icon="mdi:map-marker"></ha-icon>${esc(location)}</span>` : ""}
+          <span class="when"><ha-icon icon="mdi:calendar-clock"></ha-icon><span class="text">${esc(formatKickoff(hass, a.kickoff, a.kickoff_confirmed !== false, t))}</span></span>
+          ${location ? `<span class="where"><ha-icon icon="mdi:map-marker"></ha-icon><span class="text">${esc(location)}</span></span>` : ""}
         </div>
       </div>
       <div class="live-box">
@@ -350,8 +370,10 @@ const MATCH_STYLE = `
   .score.live { color: var(--primary-color); }
   .pens { font-size: 0.8em; }
   .info { display: flex; justify-content: center; flex-wrap: nowrap; gap: 14px; height: 22px; font-size: 0.9em; overflow: hidden; white-space: nowrap; }
-  .info span { display: inline-flex; align-items: center; gap: 4px; overflow: hidden; text-overflow: ellipsis; }
-  .info ha-icon { --mdc-icon-size: 16px; }
+  .info > span { display: inline-flex; align-items: center; gap: 4px; min-width: 0; }
+  .info .when { flex: 0 0 auto; }
+  .info .text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .info ha-icon { --mdc-icon-size: 16px; flex: 0 0 auto; }
   .live-box { border-top: 1px solid var(--divider-color); margin-top: 8px; padding-top: 6px; flex: 0 0 auto; }
   .status { height: 22px; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 0.9em; }
   .status.live { color: var(--primary-color); font-weight: 500; }
@@ -407,8 +429,13 @@ class SoccerTrackerTableCard extends HTMLElement {
     this._render();
   }
 
+  get _fit() {
+    const rows = Math.max(1, Number(this._config.rows) || 7);
+    return gridFit(24 + 32 + 22 + rows * TABLE_ROW, TABLE_ROW);
+  }
+
   get _height() {
-    return 24 + 32 + 22 + this._config.rows * TABLE_ROW;
+    return this._fit.height;
   }
 
   getCardSize() {
@@ -416,7 +443,7 @@ class SoccerTrackerTableCard extends HTMLElement {
   }
 
   getGridOptions() {
-    const rows = Math.ceil((this._height + 8) / 64);
+    const { rows } = this._fit;
     return { rows, min_rows: rows, max_rows: rows, columns: 12, min_columns: 6 };
   }
 
@@ -428,7 +455,8 @@ class SoccerTrackerTableCard extends HTMLElement {
     const table = a.table || [];
     const own = Number(stateObj?.state);
     const teamId = table.find((r) => r.rank === own)?.team_id;
-    const n = Math.max(1, Number(this._config.rows) || 7);
+    // The configured rows plus what fits in the leftover grid space.
+    const n = Math.max(1, Number(this._config.rows) || 7) + this._fit.extra;
     // A window of n rows around the team, kept inside the table.
     let start = Math.max(0, table.findIndex((r) => r.rank === own) - Math.floor(n / 2));
     start = Math.min(start, Math.max(0, table.length - n));

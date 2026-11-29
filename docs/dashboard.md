@@ -38,7 +38,7 @@ Behaviour:
 | `entities` | | Alternative to `teams`: a list of match sensors (`sensor.<team>_match`). |
 | `days` | `7` | Show matches starting within this many days. |
 | `rotate_seconds` | `10` | Seconds per match when rotating (minimum 3). |
-| `events` | `5` | Number of event rows reserved below a match (0–12). Only the last X events are shown. |
+| `events` | `5` | Minimum number of event rows reserved below a match (0–12). Only the most recent events are shown. In the sections view the card fills whole grid rows, so there may be one or two more. |
 | `show_finished` | `true` | Keep a finished match (with its final score) in the rotation for 6 hours. |
 | `title` | | Optional title above the card. |
 
@@ -68,7 +68,7 @@ with your team highlighted.
 | Option | Default | Description |
 |---|---|---|
 | `entity` | required | A position sensor, e.g. `sensor.vitesse_position_keuken_kampioen_divisie`. |
-| `rows` | `7` | Number of table rows. The rows around your team are shown; at the top or bottom of the table the window shifts so it stays full. |
+| `rows` | `7` | Minimum number of table rows; in the sections view the card fills whole grid rows, so there may be one or two more. The rows around your team are shown; at the top or bottom of the table the window shifts so it stays full. |
 | `title` | competition name | Optional title. |
 
 ```yaml
