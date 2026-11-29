@@ -1,0 +1,88 @@
+{
+ "items": [
+  {
+   "id": "142",
+   "displayName": "Feyenoord Rotterdam",
+   "type": "team",
+   "sport": "soccer",
+   "defaultLeagueSlug": "ned.1",
+   "league": "ned.1",
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/142.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "20984",
+   "displayName": "Feyenoord Rotterdam",
+   "type": "team",
+   "sport": "soccer",
+   "defaultLeagueSlug": "ned.w.1",
+   "league": "ned.w.1",
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/soccer/500/20984.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/20984.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "130898",
+   "displayName": "Feyenoord U21",
+   "type": "team",
+   "sport": "soccer",
+   "defaultLeagueSlug": "ned.3.promotion.relegation",
+   "league": "ned.3.promotion.relegation",
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/soccer/500/130898.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/130898.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  }
+ ]
+}

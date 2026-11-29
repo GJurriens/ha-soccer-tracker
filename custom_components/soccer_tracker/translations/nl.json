@@ -1,0 +1,328 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kies een databron",
+        "description": "Waar Soccer Tracker wedstrijden, standen en live wedstrijddata vandaan haalt.",
+        "data": {
+          "provider": "Databron"
+        },
+        "data_description": {
+          "provider": "ESPN is gratis en heeft geen account nodig, maar is geen officiële API en kan zonder aankondiging veranderen. API-Football is een officiële API en heeft een API-sleutel met een betaald abonnement nodig voor het huidige seizoen."
+        }
+      },
+      "api_key": {
+        "title": "Verbinden met API-Football",
+        "description": "Maak een account aan via {signup_url} en kopieer de API-sleutel uit het dashboard. Het gratis abonnement dekt alleen oudere seizoenen; voor actuele wedstrijden en standen is een betaald abonnement nodig.",
+        "data": {
+          "api_key": "API-sleutel"
+        },
+        "data_description": {
+          "api_key": "De API-sleutel uit je API-Football (api-sports.io) dashboard."
+        }
+      },
+      "settings": {
+        "title": "Instellingen",
+        "description": "Live updates lopen alleen als een wedstrijd van een gevolgd team bijna begint of bezig is.",
+        "data": {
+          "language": "Taal",
+          "live_interval": "Interval live updates",
+          "prematch_window": "Live updates starten vóór de aftrap"
+        },
+        "data_description": {
+          "language": "Taal van teksten die de integratie zelf maakt: agenda-items en berichten bij gebeurtenissen. De Home Assistant-interface volgt de taal van je profiel.",
+          "live_interval": "Hoe vaak een lopende wedstrijd wordt bijgewerkt. Lagere waarden zijn sneller maar belasten de databron meer; 15 seconden past bij hoe vaak de databronnen verversen.",
+          "prematch_window": "Aantal minuten vóór de aftrap waarop live updates starten, zodat de aftrap direct wordt opgepikt."
+        }
+      },
+      "settings_quota": {
+        "title": "Instellingen",
+        "description": "Je abonnement: {plan}, {limit} verzoeken per dag. Live updates kosten één verzoek per interval zolang een gevolgd team speelt (ongeveer 480 per wedstrijd bij 15 seconden).",
+        "data": {
+          "language": "Taal",
+          "live_interval": "Interval live updates",
+          "prematch_window": "Live updates starten vóór de aftrap"
+        },
+        "data_description": {
+          "language": "Taal van teksten die de integratie zelf maakt: agenda-items en berichten bij gebeurtenissen. De Home Assistant-interface volgt de taal van je profiel.",
+          "live_interval": "Hoe vaak een lopende wedstrijd wordt bijgewerkt. Lagere waarden zijn sneller maar belasten de databron meer; 15 seconden past bij hoe vaak de databronnen verversen.",
+          "prematch_window": "Aantal minuten vóór de aftrap waarop live updates starten, zodat de aftrap direct wordt opgepikt."
+        }
+      },
+      "team_search": {
+        "title": "Kies je teams",
+        "description": "Zoek een club of nationaal team. Tot nu toe gekozen: {selected}.",
+        "data": {
+          "team_type": "Soort team",
+          "query": "Teamnaam"
+        },
+        "data_description": {
+          "team_type": "Clubs en nationale teams worden apart gezocht.",
+          "query": "Minimaal 3 tekens, bijvoorbeeld Feyenoord of Netherlands."
+        }
+      },
+      "team_select": {
+        "title": "Teams selecteren",
+        "description": "Vink de teams aan die je wilt volgen. Jeugd- en vrouwenteams staan er apart tussen.",
+        "data": {
+          "teams": "Teams",
+          "search_more": "Nog een team zoeken"
+        },
+        "data_description": {
+          "search_more": "Zet aan om eerst teams uit een andere zoekopdracht toe te voegen."
+        }
+      },
+      "reauth_confirm": {
+        "title": "API-sleutel niet meer geldig",
+        "description": "API-Football heeft de API-sleutel geweigerd. Vul een geldige sleutel van hetzelfde account in.",
+        "data": {
+          "api_key": "API-sleutel"
+        },
+        "data_description": {
+          "api_key": "De API-sleutel uit je API-Football (api-sports.io) dashboard."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "De API-sleutel is geweigerd.",
+      "cannot_connect": "Kan geen verbinding maken met API-Football.",
+      "subscription_inactive": "Het API-Football-abonnement van dit account is niet actief.",
+      "query_too_short": "Vul minimaal 3 tekens in.",
+      "no_results": "Geen teams van dit soort gevonden. Probeer een andere spelling of controleer het soort team.",
+      "no_team_selected": "Selecteer minimaal één team, of zet \"Nog een team zoeken\" aan."
+    },
+    "abort": {
+      "already_configured": "Deze databron of dit account is al ingesteld.",
+      "reauth_successful": "De API-sleutel is bijgewerkt.",
+      "wrong_account": "Deze API-sleutel hoort bij een ander API-Football-account."
+    }
+  },
+  "config_subentries": {
+    "team": {
+      "entry_type": "Team",
+      "initiate_flow": {
+        "user": "Team toevoegen"
+      },
+      "step": {
+        "user": {
+          "title": "Team toevoegen",
+          "description": "Zoek een club of nationaal team om te volgen.",
+          "data": {
+            "team_type": "Soort team",
+            "query": "Teamnaam"
+          },
+          "data_description": {
+            "team_type": "Clubs en nationale teams worden apart gezocht.",
+            "query": "Minimaal 3 tekens, bijvoorbeeld Feyenoord of Netherlands."
+          }
+        },
+        "select": {
+          "title": "Team selecteren",
+          "data": {
+            "team_id": "Team"
+          },
+          "data_description": {
+            "team_id": "Teams die je al volgt staan er niet tussen."
+          }
+        }
+      },
+      "error": {
+        "invalid_auth": "De API-sleutel is geweigerd.",
+        "cannot_connect": "Kan geen verbinding maken met API-Football.",
+        "query_too_short": "Vul minimaal 3 tekens in.",
+        "no_results": "Geen teams van dit soort gevonden. Probeer een andere spelling of controleer het soort team.",
+        "no_new_results": "Geen teams gevonden die je nog niet volgt."
+      },
+      "abort": {
+        "already_configured": "Je volgt dit team al."
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opties Soccer Tracker",
+        "data": {
+          "language": "Taal",
+          "live_interval": "Interval live updates",
+          "prematch_window": "Live updates starten vóór de aftrap"
+        },
+        "data_description": {
+          "language": "Taal van teksten die de integratie zelf maakt: agenda-items en berichten bij gebeurtenissen. De Home Assistant-interface volgt de taal van je profiel.",
+          "live_interval": "Hoe vaak een lopende wedstrijd wordt bijgewerkt. Lagere waarden zijn sneller maar belasten de databron meer; 15 seconden past bij hoe vaak de databronnen verversen.",
+          "prematch_window": "Aantal minuten vóór de aftrap waarop live updates starten, zodat de aftrap direct wordt opgepikt."
+        }
+      }
+    }
+  },
+  "selector": {
+    "language": {
+      "options": {
+        "en": "English",
+        "nl": "Nederlands"
+      }
+    },
+    "team_type": {
+      "options": {
+        "club": "Club",
+        "national": "Nationaal team"
+      }
+    },
+    "provider": {
+      "options": {
+        "espn": "ESPN (gratis, geen account)",
+        "api_football": "API-Football (API-sleutel, betaald abonnement)"
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "playing": {
+        "name": "Speelt"
+      }
+    },
+    "calendar": {
+      "matches": {
+        "name": "Wedstrijden"
+      }
+    },
+    "sensor": {
+      "next_match": {
+        "name": "Volgende wedstrijd",
+        "state_attributes": {
+          "opponent": {
+            "name": "Tegenstander"
+          },
+          "competition": {
+            "name": "Competitie"
+          },
+          "venue": {
+            "name": "Stadion"
+          },
+          "city": {
+            "name": "Plaats"
+          },
+          "home_away": {
+            "name": "Thuis of uit",
+            "state": {
+              "home": "Thuis",
+              "away": "Uit"
+            }
+          }
+        }
+      },
+      "match": {
+        "name": "Wedstrijd",
+        "state": {
+          "scheduled": "Gepland",
+          "first_half": "Eerste helft",
+          "half_time": "Rust",
+          "second_half": "Tweede helft",
+          "extra_time": "Verlenging",
+          "break_time": "Pauze voor verlenging",
+          "penalties": "Strafschoppenserie",
+          "suspended": "Onderbroken",
+          "interrupted": "Stilgelegd",
+          "live": "Live",
+          "finished": "Afgelopen",
+          "finished_after_extra_time": "Afgelopen na verlenging",
+          "finished_after_penalties": "Afgelopen na strafschoppen",
+          "postponed": "Uitgesteld",
+          "cancelled": "Afgelast",
+          "abandoned": "Gestaakt",
+          "awarded": "Reglementair beslist",
+          "walkover": "Walk-over",
+          "no_match": "Geen wedstrijd"
+        },
+        "state_attributes": {
+          "score": {
+            "name": "Stand"
+          },
+          "minute": {
+            "name": "Minuut"
+          },
+          "opponent": {
+            "name": "Tegenstander"
+          },
+          "competition": {
+            "name": "Competitie"
+          },
+          "home_away": {
+            "name": "Thuis of uit",
+            "state": {
+              "home": "Thuis",
+              "away": "Uit"
+            }
+          }
+        }
+      },
+      "last_result": {
+        "name": "Laatste uitslag",
+        "state": {
+          "win": "Winst",
+          "draw": "Gelijk",
+          "loss": "Verlies"
+        },
+        "state_attributes": {
+          "score": {
+            "name": "Uitslag"
+          },
+          "opponent": {
+            "name": "Tegenstander"
+          }
+        }
+      },
+      "position": {
+        "name": "Positie {competition}",
+        "state_attributes": {
+          "points": {
+            "name": "Punten"
+          },
+          "played": {
+            "name": "Gespeeld"
+          },
+          "form": {
+            "name": "Vorm"
+          }
+        }
+      },
+      "requests_remaining": {
+        "name": "Resterende API-verzoeken vandaag"
+      }
+    }
+  },
+  "exceptions": {
+    "auth_failed": {
+      "message": "API-Football heeft de API-sleutel geweigerd."
+    },
+    "plan_restricted": {
+      "message": "Je API-Football-abonnement geeft geen toegang tot het huidige seizoen. Upgrade je abonnement en probeer het daarna opnieuw via de reparatiemelding. Details: {error}"
+    },
+    "schedule_update_failed": {
+      "message": "Fout bij bijwerken van het wedstrijdschema via API-Football: {error}"
+    },
+    "standings_update_failed": {
+      "message": "Fout bij bijwerken van de standen via API-Football: {error}"
+    },
+    "live_update_failed": {
+      "message": "Fout bij bijwerken van live wedstrijddata via API-Football: {error}"
+    }
+  },
+  "issues": {
+    "plan_restriction": {
+      "title": "API-Football-abonnement bevat het huidige seizoen niet",
+      "fix_flow": {
+        "step": {
+          "confirm": {
+            "title": "Opnieuw proberen na upgrade",
+            "description": "API-Football heeft een verzoek geweigerd omdat je abonnement het niet dekt: {message}\n\nHet gratis abonnement dekt alleen oudere seizoenen, dus Soccer Tracker kan geen actuele wedstrijden en standen ophalen. Om geen verzoeken te verspillen probeert de integratie het niet zelf opnieuw.\n\nUpgrade je abonnement in het API-Football-dashboard en kies daarna **Verzenden** om het opnieuw te proberen."
+          }
+        }
+      }
+    },
+    "quota_exhausted": {
+      "title": "Daglimiet API-Football bereikt",
+      "description": "Het dagelijkse aantal verzoeken van je API-Football-abonnement is op. Updates stoppen tot de limiet om middernacht UTC wordt gereset. Gebruik een langer interval voor live updates of een groter abonnement om dit te voorkomen."
+    }
+  }
+}

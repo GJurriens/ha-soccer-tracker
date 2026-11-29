@@ -1,0 +1,552 @@
+{
+ "uid": "s:600~l:725",
+ "id": "11",
+ "name": "Dutch Eredivisie",
+ "abbreviation": "Eredivisie",
+ "children": [
+  {
+   "uid": "s:600~l:725~g:1",
+   "id": "1",
+   "name": "2026-2027 Dutch Eredivisie",
+   "abbreviation": "2026-2027",
+   "standings": {
+    "id": "0",
+    "name": "overall",
+    "displayName": "Standings",
+    "season": 2026,
+    "seasonType": 1,
+    "seasonDisplayName": "2026-27 Dutch Eredivisie",
+    "entries": [
+     {
+      "team": {
+       "id": "148",
+       "uid": "s:600~t:148",
+       "location": "PSV Eindhoven",
+       "name": "PSV Eindhoven",
+       "abbreviation": "PSV",
+       "displayName": "PSV Eindhoven",
+       "shortDisplayName": "PSV",
+       "isActive": true,
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2020-11-16T15:55Z"
+        }
+       ],
+       "isNational": false
+      },
+      "note": {
+       "color": "#81D6AC",
+       "description": "Champions League",
+       "rank": 1
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "displayName": "Games Played",
+        "shortDisplayName": "GP",
+        "description": "Number of Games Played",
+        "abbreviation": "GP",
+        "type": "gamesplayed",
+        "value": 14.0,
+        "displayValue": "14"
+       },
+       {
+        "name": "losses",
+        "displayName": "Losses",
+        "shortDisplayName": "L",
+        "description": "Losses",
+        "abbreviation": "L",
+        "type": "losses",
+        "value": 2.0,
+        "displayValue": "2"
+       },
+       {
+        "name": "pointDifferential",
+        "displayName": "Goal Difference",
+        "shortDisplayName": "GD",
+        "description": "Goal Difference",
+        "abbreviation": "GD",
+        "type": "pointdifferential",
+        "value": 32.0,
+        "displayValue": "+32"
+       },
+       {
+        "name": "points",
+        "displayName": "Points",
+        "shortDisplayName": "P",
+        "description": "Points",
+        "abbreviation": "P",
+        "type": "points",
+        "value": 32.0,
+        "displayValue": "32"
+       },
+       {
+        "name": "pointsAgainst",
+        "displayName": "Goals Against",
+        "shortDisplayName": "A",
+        "description": "Goals Against",
+        "abbreviation": "A",
+        "type": "pointsagainst",
+        "value": 16.0,
+        "displayValue": "16"
+       },
+       {
+        "name": "pointsFor",
+        "displayName": "Goals For",
+        "shortDisplayName": "F",
+        "description": "Goals For",
+        "abbreviation": "F",
+        "type": "pointsfor",
+        "value": 48.0,
+        "displayValue": "48"
+       },
+       {
+        "name": "ties",
+        "displayName": "Draws",
+        "shortDisplayName": "D",
+        "description": "Draws",
+        "abbreviation": "D",
+        "type": "ties",
+        "value": 2.0,
+        "displayValue": "2"
+       },
+       {
+        "name": "wins",
+        "displayName": "Wins",
+        "shortDisplayName": "W",
+        "description": "Wins",
+        "abbreviation": "W",
+        "type": "wins",
+        "value": 10.0,
+        "displayValue": "10"
+       },
+       {
+        "name": "advanced",
+        "displayName": "Advanced",
+        "shortDisplayName": "ADV",
+        "description": "Advanced",
+        "abbreviation": "ADV",
+        "type": "advanced",
+        "value": 0.0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "displayName": "Point Deductions",
+        "shortDisplayName": "Deductions",
+        "description": "Point Deductions",
+        "abbreviation": "PD",
+        "type": "deductions",
+        "value": 0.0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "displayName": "Points Per Game",
+        "shortDisplayName": "PPG",
+        "description": "Points Per Game",
+        "abbreviation": "PPG",
+        "type": "ppg",
+        "value": 0.0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "displayName": "Rank",
+        "shortDisplayName": "Rank",
+        "description": "Rank",
+        "abbreviation": "R",
+        "type": "rank",
+        "value": 1.0,
+        "displayValue": "1"
+       },
+       {
+        "name": "rankChange",
+        "displayName": "Rank Change",
+        "shortDisplayName": "Rank Change",
+        "description": "Rank Change",
+        "abbreviation": "RC",
+        "type": "rankchange",
+        "value": 0.0,
+        "displayValue": "0"
+       },
+       {
+        "id": "0",
+        "name": "overall",
+        "abbreviation": "Total",
+        "displayName": "Overall",
+        "shortDisplayName": "OVER",
+        "description": "Overall Record",
+        "type": "total",
+        "summary": "10-2-2",
+        "displayValue": "10-2-2"
+       }
+      ]
+     },
+     {
+      "team": {
+       "id": "139",
+       "uid": "s:600~t:139",
+       "location": "Ajax Amsterdam",
+       "name": "Ajax Amsterdam",
+       "abbreviation": "AJA",
+       "displayName": "Ajax Amsterdam",
+       "shortDisplayName": "Ajax",
+       "isActive": true,
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2025-07-10T21:12Z"
+        }
+       ],
+       "isNational": false
+      },
+      "note": {
+       "color": "#81D6AC",
+       "description": "Champions League",
+       "rank": 2
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "displayName": "Games Played",
+        "shortDisplayName": "GP",
+        "description": "Number of Games Played",
+        "abbreviation": "GP",
+        "type": "gamesplayed",
+        "value": 13.0,
+        "displayValue": "13"
+       },
+       {
+        "name": "losses",
+        "displayName": "Losses",
+        "shortDisplayName": "L",
+        "description": "Losses",
+        "abbreviation": "L",
+        "type": "losses",
+        "value": 1.0,
+        "displayValue": "1"
+       },
+       {
+        "name": "pointDifferential",
+        "displayName": "Goal Difference",
+        "shortDisplayName": "GD",
+        "description": "Goal Difference",
+        "abbreviation": "GD",
+        "type": "pointdifferential",
+        "value": 20.0,
+        "displayValue": "+20"
+       },
+       {
+        "name": "points",
+        "displayName": "Points",
+        "shortDisplayName": "P",
+        "description": "Points",
+        "abbreviation": "P",
+        "type": "points",
+        "value": 28.0,
+        "displayValue": "28"
+       },
+       {
+        "name": "pointsAgainst",
+        "displayName": "Goals Against",
+        "shortDisplayName": "A",
+        "description": "Goals Against",
+        "abbreviation": "A",
+        "type": "pointsagainst",
+        "value": 15.0,
+        "displayValue": "15"
+       },
+       {
+        "name": "pointsFor",
+        "displayName": "Goals For",
+        "shortDisplayName": "F",
+        "description": "Goals For",
+        "abbreviation": "F",
+        "type": "pointsfor",
+        "value": 35.0,
+        "displayValue": "35"
+       },
+       {
+        "name": "ties",
+        "displayName": "Draws",
+        "shortDisplayName": "D",
+        "description": "Draws",
+        "abbreviation": "D",
+        "type": "ties",
+        "value": 4.0,
+        "displayValue": "4"
+       },
+       {
+        "name": "wins",
+        "displayName": "Wins",
+        "shortDisplayName": "W",
+        "description": "Wins",
+        "abbreviation": "W",
+        "type": "wins",
+        "value": 8.0,
+        "displayValue": "8"
+       },
+       {
+        "name": "advanced",
+        "displayName": "Advanced",
+        "shortDisplayName": "ADV",
+        "description": "Advanced",
+        "abbreviation": "ADV",
+        "type": "advanced",
+        "value": 0.0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "displayName": "Point Deductions",
+        "shortDisplayName": "Deductions",
+        "description": "Point Deductions",
+        "abbreviation": "PD",
+        "type": "deductions",
+        "value": 0.0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "displayName": "Points Per Game",
+        "shortDisplayName": "PPG",
+        "description": "Points Per Game",
+        "abbreviation": "PPG",
+        "type": "ppg",
+        "value": 0.0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "displayName": "Rank",
+        "shortDisplayName": "Rank",
+        "description": "Rank",
+        "abbreviation": "R",
+        "type": "rank",
+        "value": 2.0,
+        "displayValue": "2"
+       },
+       {
+        "name": "rankChange",
+        "displayName": "Rank Change",
+        "shortDisplayName": "Rank Change",
+        "description": "Rank Change",
+        "abbreviation": "RC",
+        "type": "rankchange",
+        "value": 0.0,
+        "displayValue": "0"
+       },
+       {
+        "id": "0",
+        "name": "overall",
+        "abbreviation": "Total",
+        "displayName": "Overall",
+        "shortDisplayName": "OVER",
+        "description": "Overall Record",
+        "type": "total",
+        "summary": "8-4-1",
+        "displayValue": "8-4-1"
+       }
+      ]
+     },
+     {
+      "team": {
+       "id": "152",
+       "uid": "s:600~t:152",
+       "location": "FC Twente",
+       "name": "FC Twente",
+       "abbreviation": "TWE",
+       "displayName": "FC Twente",
+       "shortDisplayName": "FC Twente",
+       "isActive": true,
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2026-04-20T14:42Z"
+        }
+       ],
+       "isNational": false
+      },
+      "note": {
+       "color": "#B5E7CE",
+       "description": "Champions League qualifying",
+       "rank": 3
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "displayName": "Games Played",
+        "shortDisplayName": "GP",
+        "description": "Number of Games Played",
+        "abbreviation": "GP",
+        "type": "gamesplayed",
+        "value": 13.0,
+        "displayValue": "13"
+       },
+       {
+        "name": "losses",
+        "displayName": "Losses",
+        "shortDisplayName": "L",
+        "description": "Losses",
+        "abbreviation": "L",
+        "type": "losses",
+        "value": 2.0,
+        "displayValue": "2"
+       },
+       {
+        "name": "pointDifferential",
+        "displayName": "Goal Difference",
+        "shortDisplayName": "GD",
+        "description": "Goal Difference",
+        "abbreviation": "GD",
+        "type": "pointdifferential",
+        "value": 19.0,
+        "displayValue": "+19"
+       },
+       {
+        "name": "points",
+        "displayName": "Points",
+        "shortDisplayName": "P",
+        "description": "Points",
+        "abbreviation": "P",
+        "type": "points",
+        "value": 27.0,
+        "displayValue": "27"
+       },
+       {
+        "name": "pointsAgainst",
+        "displayName": "Goals Against",
+        "shortDisplayName": "A",
+        "description": "Goals Against",
+        "abbreviation": "A",
+        "type": "pointsagainst",
+        "value": 13.0,
+        "displayValue": "13"
+       },
+       {
+        "name": "pointsFor",
+        "displayName": "Goals For",
+        "shortDisplayName": "F",
+        "description": "Goals For",
+        "abbreviation": "F",
+        "type": "pointsfor",
+        "value": 32.0,
+        "displayValue": "32"
+       },
+       {
+        "name": "ties",
+        "displayName": "Draws",
+        "shortDisplayName": "D",
+        "description": "Draws",
+        "abbreviation": "D",
+        "type": "ties",
+        "value": 3.0,
+        "displayValue": "3"
+       },
+       {
+        "name": "wins",
+        "displayName": "Wins",
+        "shortDisplayName": "W",
+        "description": "Wins",
+        "abbreviation": "W",
+        "type": "wins",
+        "value": 8.0,
+        "displayValue": "8"
+       },
+       {
+        "name": "advanced",
+        "displayName": "Advanced",
+        "shortDisplayName": "ADV",
+        "description": "Advanced",
+        "abbreviation": "ADV",
+        "type": "advanced",
+        "value": 0.0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "displayName": "Point Deductions",
+        "shortDisplayName": "Deductions",
+        "description": "Point Deductions",
+        "abbreviation": "PD",
+        "type": "deductions",
+        "value": 0.0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "displayName": "Points Per Game",
+        "shortDisplayName": "PPG",
+        "description": "Points Per Game",
+        "abbreviation": "PPG",
+        "type": "ppg",
+        "value": 0.0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "displayName": "Rank",
+        "shortDisplayName": "Rank",
+        "description": "Rank",
+        "abbreviation": "R",
+        "type": "rank",
+        "value": 3.0,
+        "displayValue": "3"
+       },
+       {
+        "name": "rankChange",
+        "displayName": "Rank Change",
+        "shortDisplayName": "Rank Change",
+        "description": "Rank Change",
+        "abbreviation": "RC",
+        "type": "rankchange",
+        "value": 0.0,
+        "displayValue": "0"
+       },
+       {
+        "id": "0",
+        "name": "overall",
+        "abbreviation": "Total",
+        "displayName": "Overall",
+        "shortDisplayName": "OVER",
+        "description": "Overall Record",
+        "type": "total",
+        "summary": "8-3-2",
+        "displayValue": "8-3-2"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "season": {
+  "year": 2026,
+  "startDate": "2026-06-01T04:00Z",
+  "endDate": "2027-06-01T03:59Z",
+  "displayName": "2026-27 Dutch Eredivisie"
+ }
+}

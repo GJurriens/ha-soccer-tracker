@@ -1,0 +1,22 @@
+{
+  "domain": "soccer_tracker",
+  "name": "Soccer Tracker",
+  "after_dependencies": [
+    "frontend",
+    "http"
+  ],
+  "codeowners": [
+    "@GJurriens"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/GJurriens/ha-soccer-tracker/blob/main/docs/index.md",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/GJurriens/ha-soccer-tracker/issues",
+  "loggers": [
+    "custom_components.soccer_tracker"
+  ],
+  "requirements": [],
+  "version": "0.3.0"
+}

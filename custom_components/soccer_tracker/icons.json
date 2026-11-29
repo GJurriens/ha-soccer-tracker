@@ -1,0 +1,33 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "playing": { "default": "mdi:soccer", "state": { "off": "mdi:soccer-field" } }
+    },
+    "calendar": {
+      "matches": { "default": "mdi:calendar-star" }
+    },
+    "sensor": {
+      "next_match": { "default": "mdi:calendar-clock" },
+      "match": {
+        "default": "mdi:soccer",
+        "state": {
+          "scheduled": "mdi:clock-outline",
+          "half_time": "mdi:timer-pause-outline",
+          "finished": "mdi:flag-checkered",
+          "finished_after_extra_time": "mdi:flag-checkered",
+          "finished_after_penalties": "mdi:flag-checkered",
+          "postponed": "mdi:calendar-remove",
+          "cancelled": "mdi:cancel",
+          "abandoned": "mdi:cancel",
+          "no_match": "mdi:soccer-field"
+        }
+      },
+      "last_result": {
+        "default": "mdi:scoreboard-outline",
+        "state": { "win": "mdi:trophy", "draw": "mdi:equal", "loss": "mdi:emoticon-sad-outline" }
+      },
+      "position": { "default": "mdi:format-list-numbered" },
+      "requests_remaining": { "default": "mdi:api" }
+    }
+  }
+}

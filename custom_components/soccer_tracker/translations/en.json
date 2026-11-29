@@ -1,0 +1,328 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Choose a data source",
+        "description": "Where Soccer Tracker gets fixtures, standings and live match data from.",
+        "data": {
+          "provider": "Data source"
+        },
+        "data_description": {
+          "provider": "ESPN is free and needs no account, but is not an official API and can change without notice. API-Football is an official API and needs an API key with a paid plan for the current season."
+        }
+      },
+      "api_key": {
+        "title": "Connect to API-Football",
+        "description": "Create an account at {signup_url} and copy the API key from the dashboard. The free plan only covers older seasons; a paid plan is needed for current fixtures and standings.",
+        "data": {
+          "api_key": "API key"
+        },
+        "data_description": {
+          "api_key": "The API key from your API-Football (api-sports.io) dashboard."
+        }
+      },
+      "settings": {
+        "title": "Settings",
+        "description": "Live updates run only while a followed team's match is about to start or in progress.",
+        "data": {
+          "language": "Language",
+          "live_interval": "Live update interval",
+          "prematch_window": "Start live updates before kick-off"
+        },
+        "data_description": {
+          "language": "Language of texts the integration writes itself: calendar events and event messages. The Home Assistant interface follows your profile language.",
+          "live_interval": "How often a match in progress is updated. Lower values are faster but put more load on the data source; 15 seconds matches how often the data sources refresh.",
+          "prematch_window": "Minutes before kick-off at which live updates start, so the kick-off is picked up right away."
+        }
+      },
+      "settings_quota": {
+        "title": "Settings",
+        "description": "Your plan: {plan}, {limit} requests per day. Live updates use one request per interval while a followed team plays (about 480 per match at 15 seconds).",
+        "data": {
+          "language": "Language",
+          "live_interval": "Live update interval",
+          "prematch_window": "Start live updates before kick-off"
+        },
+        "data_description": {
+          "language": "Language of texts the integration writes itself: calendar events and event messages. The Home Assistant interface follows your profile language.",
+          "live_interval": "How often a match in progress is updated. Lower values are faster but put more load on the data source; 15 seconds matches how often the data sources refresh.",
+          "prematch_window": "Minutes before kick-off at which live updates start, so the kick-off is picked up right away."
+        }
+      },
+      "team_search": {
+        "title": "Choose your teams",
+        "description": "Search for a club or national team. Selected so far: {selected}.",
+        "data": {
+          "team_type": "Type of team",
+          "query": "Team name"
+        },
+        "data_description": {
+          "team_type": "Clubs and national teams are searched separately.",
+          "query": "At least 3 characters, for example Feyenoord or Netherlands."
+        }
+      },
+      "team_select": {
+        "title": "Select teams",
+        "description": "Tick the teams to follow. Youth and women's teams are listed separately.",
+        "data": {
+          "teams": "Teams",
+          "search_more": "Search for another team"
+        },
+        "data_description": {
+          "search_more": "Turn on to add teams from another search before finishing."
+        }
+      },
+      "reauth_confirm": {
+        "title": "API key no longer valid",
+        "description": "API-Football rejected the API key. Enter a valid key for the same account.",
+        "data": {
+          "api_key": "API key"
+        },
+        "data_description": {
+          "api_key": "The API key from your API-Football (api-sports.io) dashboard."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The API key was rejected.",
+      "cannot_connect": "Could not connect to API-Football.",
+      "subscription_inactive": "The API-Football subscription of this account is not active.",
+      "query_too_short": "Enter at least 3 characters.",
+      "no_results": "No teams of this type found. Try another spelling or check the type of team.",
+      "no_team_selected": "Select at least one team, or turn on \"Search for another team\"."
+    },
+    "abort": {
+      "already_configured": "This data source or account is already configured.",
+      "reauth_successful": "The API key was updated.",
+      "wrong_account": "This API key belongs to a different API-Football account."
+    }
+  },
+  "config_subentries": {
+    "team": {
+      "entry_type": "Team",
+      "initiate_flow": {
+        "user": "Add team"
+      },
+      "step": {
+        "user": {
+          "title": "Add a team",
+          "description": "Search for a club or national team to follow.",
+          "data": {
+            "team_type": "Type of team",
+            "query": "Team name"
+          },
+          "data_description": {
+            "team_type": "Clubs and national teams are searched separately.",
+            "query": "At least 3 characters, for example Feyenoord or Netherlands."
+          }
+        },
+        "select": {
+          "title": "Select team",
+          "data": {
+            "team_id": "Team"
+          },
+          "data_description": {
+            "team_id": "Teams you already follow are not listed."
+          }
+        }
+      },
+      "error": {
+        "invalid_auth": "The API key was rejected.",
+        "cannot_connect": "Could not connect to API-Football.",
+        "query_too_short": "Enter at least 3 characters.",
+        "no_results": "No teams of this type found. Try another spelling or check the type of team.",
+        "no_new_results": "No teams found that you don't follow already."
+      },
+      "abort": {
+        "already_configured": "You already follow this team."
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Soccer Tracker options",
+        "data": {
+          "language": "Language",
+          "live_interval": "Live update interval",
+          "prematch_window": "Start live updates before kick-off"
+        },
+        "data_description": {
+          "language": "Language of texts the integration writes itself: calendar events and event messages. The Home Assistant interface follows your profile language.",
+          "live_interval": "How often a match in progress is updated. Lower values are faster but put more load on the data source; 15 seconds matches how often the data sources refresh.",
+          "prematch_window": "Minutes before kick-off at which live updates start, so the kick-off is picked up right away."
+        }
+      }
+    }
+  },
+  "selector": {
+    "language": {
+      "options": {
+        "en": "English",
+        "nl": "Nederlands"
+      }
+    },
+    "team_type": {
+      "options": {
+        "club": "Club",
+        "national": "National team"
+      }
+    },
+    "provider": {
+      "options": {
+        "espn": "ESPN (free, no account)",
+        "api_football": "API-Football (API key, paid plan)"
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "playing": {
+        "name": "Playing"
+      }
+    },
+    "calendar": {
+      "matches": {
+        "name": "Matches"
+      }
+    },
+    "sensor": {
+      "next_match": {
+        "name": "Next match",
+        "state_attributes": {
+          "opponent": {
+            "name": "Opponent"
+          },
+          "competition": {
+            "name": "Competition"
+          },
+          "venue": {
+            "name": "Stadium"
+          },
+          "city": {
+            "name": "City"
+          },
+          "home_away": {
+            "name": "Home or away",
+            "state": {
+              "home": "Home",
+              "away": "Away"
+            }
+          }
+        }
+      },
+      "match": {
+        "name": "Match",
+        "state": {
+          "scheduled": "Scheduled",
+          "first_half": "First half",
+          "half_time": "Half time",
+          "second_half": "Second half",
+          "extra_time": "Extra time",
+          "break_time": "Break before extra time",
+          "penalties": "Penalty shoot-out",
+          "suspended": "Suspended",
+          "interrupted": "Interrupted",
+          "live": "Live",
+          "finished": "Finished",
+          "finished_after_extra_time": "Finished after extra time",
+          "finished_after_penalties": "Finished after penalties",
+          "postponed": "Postponed",
+          "cancelled": "Cancelled",
+          "abandoned": "Abandoned",
+          "awarded": "Awarded",
+          "walkover": "Walkover",
+          "no_match": "No match"
+        },
+        "state_attributes": {
+          "score": {
+            "name": "Score"
+          },
+          "minute": {
+            "name": "Minute"
+          },
+          "opponent": {
+            "name": "Opponent"
+          },
+          "competition": {
+            "name": "Competition"
+          },
+          "home_away": {
+            "name": "Home or away",
+            "state": {
+              "home": "Home",
+              "away": "Away"
+            }
+          }
+        }
+      },
+      "last_result": {
+        "name": "Last result",
+        "state": {
+          "win": "Win",
+          "draw": "Draw",
+          "loss": "Loss"
+        },
+        "state_attributes": {
+          "score": {
+            "name": "Score"
+          },
+          "opponent": {
+            "name": "Opponent"
+          }
+        }
+      },
+      "position": {
+        "name": "Position {competition}",
+        "state_attributes": {
+          "points": {
+            "name": "Points"
+          },
+          "played": {
+            "name": "Played"
+          },
+          "form": {
+            "name": "Form"
+          }
+        }
+      },
+      "requests_remaining": {
+        "name": "API requests remaining today"
+      }
+    }
+  },
+  "exceptions": {
+    "auth_failed": {
+      "message": "API-Football rejected the API key."
+    },
+    "plan_restricted": {
+      "message": "Your API-Football plan does not give access to the current season. Upgrade the plan, then use the repair notice to try again. Details: {error}"
+    },
+    "schedule_update_failed": {
+      "message": "Error updating the match schedule from API-Football: {error}"
+    },
+    "standings_update_failed": {
+      "message": "Error updating the standings from API-Football: {error}"
+    },
+    "live_update_failed": {
+      "message": "Error updating live match data from API-Football: {error}"
+    }
+  },
+  "issues": {
+    "plan_restriction": {
+      "title": "API-Football plan does not include the current season",
+      "fix_flow": {
+        "step": {
+          "confirm": {
+            "title": "Try again after upgrading",
+            "description": "API-Football refused a request because your subscription plan does not cover it: {message}\n\nThe free plan only covers older seasons, so Soccer Tracker cannot get current fixtures and standings. To avoid using up requests, it does not retry on its own.\n\nUpgrade the plan in the API-Football dashboard, then select **Submit** to try again."
+          }
+        }
+      }
+    },
+    "quota_exhausted": {
+      "title": "API-Football daily request limit reached",
+      "description": "Your API-Football plan's daily request limit is used up. Updates stop until the limit resets at midnight UTC. Use a longer live update interval or a larger plan to avoid this."
+    }
+  }
+}

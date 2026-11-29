@@ -1,0 +1,144 @@
+{
+ "items": [
+  {
+   "id": "11627",
+   "displayName": "Netherlands U21",
+   "type": "team",
+   "sport": "soccer",
+   "defaultLeagueSlug": "uefa.euro_u21_qual",
+   "league": "uefa.euro_u21_qual",
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/ned.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "449",
+   "displayName": "Netherlands",
+   "type": "team",
+   "sport": "soccer",
+   "defaultLeagueSlug": "uefa.nations",
+   "league": "uefa.nations",
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/ned.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7151",
+   "displayName": "Netherlands",
+   "type": "team",
+   "sport": "soccer",
+   "defaultLeagueSlug": "fifa.wworldq.uefa",
+   "league": "fifa.wworldq.uefa",
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/ned.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "130905",
+   "displayName": "Netherlands U17",
+   "type": "team",
+   "sport": "soccer",
+   "defaultLeagueSlug": "fifa.wworld.u17",
+   "league": "fifa.wworld.u17",
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/ned.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18304",
+   "displayName": "Netherlands U19",
+   "type": "team",
+   "sport": "soccer",
+   "defaultLeagueSlug": "uefa.euro.u19",
+   "league": "uefa.euro.u19",
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/ned.png",
+     "width": 500,
+     "height": 500,
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  }
+ ]
+}

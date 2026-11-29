@@ -1,0 +1,561 @@
+{
+ "team": {
+  "id": "154",
+  "displayName": "Vitesse",
+  "isNational": false
+ },
+ "events": [
+  {
+   "id": "401876066",
+   "date": "2026-12-04T19:00Z",
+   "name": "VVV-Venlo at Vitesse",
+   "shortName": "VVV @ VIT",
+   "season": {
+    "year": 2026,
+    "displayName": "2026-27 Keuken Kampioen Divisie"
+   },
+   "seasonType": {
+    "id": "1",
+    "type": 14251,
+    "name": "2026-27 Keuken Kampioen Divisie",
+    "abbreviation": "2026-27 Keuken Kampioen Divisie"
+   },
+   "timeValid": true,
+   "competitions": [
+    {
+     "id": "401876066",
+     "date": "2026-12-04T19:00Z",
+     "attendance": 0,
+     "timeValid": true,
+     "neutralSite": false,
+     "boxscoreAvailable": true,
+     "ticketsAvailable": false,
+     "venue": {
+      "fullName": "GelreDome",
+      "address": {
+       "city": "Arnhem",
+       "country": "Netherlands"
+      }
+     },
+     "competitors": [
+      {
+       "id": "154",
+       "type": "team",
+       "order": 0,
+       "homeAway": "home",
+       "winner": false,
+       "team": {
+        "id": "154",
+        "location": "Vitesse",
+        "abbreviation": "VIT",
+        "displayName": "Vitesse",
+        "shortDisplayName": "Vitesse",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/154.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2020-11-16T15:55Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/154.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2020-11-16T15:57Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "3731",
+       "type": "team",
+       "order": 1,
+       "homeAway": "away",
+       "winner": false,
+       "team": {
+        "id": "3731",
+        "location": "VVV-Venlo",
+        "abbreviation": "VVV",
+        "displayName": "VVV-Venlo",
+        "shortDisplayName": "VVV Venlo",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/3731.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2020-11-16T15:55Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/3731.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2020-11-16T15:57Z"
+         }
+        ]
+       }
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "addedClock": 0.0,
+      "displayClock": "0'",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Fri, December 4th at 2:00 PM EST",
+       "shortDetail": "12/4 - 2:00 PM EST"
+      }
+     }
+    }
+   ],
+   "league": {
+    "id": "3933",
+    "alternateId": "105",
+    "name": "Dutch Keuken Kampioen Divisie",
+    "abbreviation": "Keuken Kampioen Divisie",
+    "shortName": "Keuken Kampioen Divisie",
+    "midsizeName": "NED.2",
+    "slug": "ned.2",
+    "isTournament": false
+   }
+  },
+  {
+   "id": "401876072",
+   "date": "2026-12-11T19:00Z",
+   "name": "Helmond Sport at Vitesse",
+   "shortName": "HEL @ VIT",
+   "season": {
+    "year": 2026,
+    "displayName": "2026-27 Keuken Kampioen Divisie"
+   },
+   "seasonType": {
+    "id": "1",
+    "type": 14251,
+    "name": "2026-27 Keuken Kampioen Divisie",
+    "abbreviation": "2026-27 Keuken Kampioen Divisie"
+   },
+   "timeValid": true,
+   "competitions": [
+    {
+     "id": "401876072",
+     "date": "2026-12-11T19:00Z",
+     "attendance": 0,
+     "timeValid": true,
+     "neutralSite": false,
+     "boxscoreAvailable": true,
+     "ticketsAvailable": false,
+     "venue": {
+      "fullName": "GelreDome",
+      "address": {
+       "city": "Arnhem",
+       "country": "Netherlands"
+      }
+     },
+     "competitors": [
+      {
+       "id": "154",
+       "type": "team",
+       "order": 0,
+       "homeAway": "home",
+       "winner": false,
+       "team": {
+        "id": "154",
+        "location": "Vitesse",
+        "abbreviation": "VIT",
+        "displayName": "Vitesse",
+        "shortDisplayName": "Vitesse",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/154.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2020-11-16T15:55Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/154.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2020-11-16T15:57Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "3775",
+       "type": "team",
+       "order": 1,
+       "homeAway": "away",
+       "winner": false,
+       "team": {
+        "id": "3775",
+        "location": "Helmond Sport",
+        "abbreviation": "HEL",
+        "displayName": "Helmond Sport",
+        "shortDisplayName": "Helmond Spor",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/3775.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2020-11-16T22:12Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/3775.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2020-11-16T22:12Z"
+         }
+        ]
+       }
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "addedClock": 0.0,
+      "displayClock": "0'",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Fri, December 11th at 2:00 PM EST",
+       "shortDetail": "12/11 - 2:00 PM EST"
+      }
+     }
+    }
+   ],
+   "league": {
+    "id": "3933",
+    "alternateId": "105",
+    "name": "Dutch Keuken Kampioen Divisie",
+    "abbreviation": "Keuken Kampioen Divisie",
+    "shortName": "Keuken Kampioen Divisie",
+    "midsizeName": "NED.2",
+    "slug": "ned.2",
+    "isTournament": false
+   }
+  },
+  {
+   "id": "401932557",
+   "date": "2026-12-16T20:00Z",
+   "name": "Vitesse at PSV Eindhoven",
+   "shortName": "VIT @ PSV",
+   "season": {
+    "year": 2026,
+    "displayName": "2026-27 Dutch KNVB Beker"
+   },
+   "seasonType": {
+    "id": "4",
+    "type": 14475,
+    "name": "Second Round",
+    "abbreviation": "Second Round"
+   },
+   "timeValid": true,
+   "competitions": [
+    {
+     "id": "401932557",
+     "date": "2026-12-16T20:00Z",
+     "attendance": 0,
+     "timeValid": true,
+     "neutralSite": false,
+     "boxscoreAvailable": true,
+     "ticketsAvailable": false,
+     "venue": {
+      "fullName": "Philips Stadion",
+      "address": {
+       "city": "Eindhoven",
+       "country": "Netherlands"
+      }
+     },
+     "competitors": [
+      {
+       "id": "148",
+       "type": "team",
+       "order": 0,
+       "homeAway": "home",
+       "winner": false,
+       "team": {
+        "id": "148",
+        "location": "PSV Eindhoven",
+        "abbreviation": "PSV",
+        "displayName": "PSV Eindhoven",
+        "shortDisplayName": "PSV",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2020-11-16T15:55Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/148.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2020-11-16T15:56Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "154",
+       "type": "team",
+       "order": 1,
+       "homeAway": "away",
+       "winner": false,
+       "team": {
+        "id": "154",
+        "location": "Vitesse",
+        "abbreviation": "VIT",
+        "displayName": "Vitesse",
+        "shortDisplayName": "Vitesse",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/154.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2020-11-16T15:55Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/154.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2020-11-16T15:57Z"
+         }
+        ]
+       }
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "addedClock": 0.0,
+      "displayClock": "0'",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Wed, December 16th at 3:00 PM EST",
+       "shortDetail": "12/16 - 3:00 PM EST"
+      }
+     }
+    }
+   ],
+   "league": {
+    "id": "3957",
+    "alternateId": "2196",
+    "name": "Dutch KNVB Beker",
+    "abbreviation": "KNVB Beker",
+    "shortName": "KNVB Beker",
+    "midsizeName": "NED.CUP",
+    "slug": "ned.cup",
+    "isTournament": true
+   }
+  },
+  {
+   "id": "401875481",
+   "date": "2026-12-19T19:00Z",
+   "name": "Vitesse at Almere City",
+   "shortName": "VIT @ ALM",
+   "season": {
+    "year": 2026,
+    "displayName": "2026-27 Keuken Kampioen Divisie"
+   },
+   "seasonType": {
+    "id": "1",
+    "type": 14251,
+    "name": "2026-27 Keuken Kampioen Divisie",
+    "abbreviation": "2026-27 Keuken Kampioen Divisie"
+   },
+   "timeValid": true,
+   "competitions": [
+    {
+     "id": "401875481",
+     "date": "2026-12-19T19:00Z",
+     "attendance": 0,
+     "timeValid": true,
+     "neutralSite": false,
+     "boxscoreAvailable": true,
+     "ticketsAvailable": false,
+     "venue": {
+      "fullName": "Yanmar Stadion",
+      "address": {
+       "city": "Almere",
+       "country": "Netherlands"
+      }
+     },
+     "competitors": [
+      {
+       "id": "5291",
+       "type": "team",
+       "order": 0,
+       "homeAway": "home",
+       "winner": false,
+       "team": {
+        "id": "5291",
+        "location": "Almere City",
+        "abbreviation": "ALM",
+        "displayName": "Almere City",
+        "shortDisplayName": "Almere City",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/5291.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2018-06-05T12:14Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/5291.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2018-12-17T21:09Z"
+         }
+        ]
+       }
+      },
+      {
+       "id": "154",
+       "type": "team",
+       "order": 1,
+       "homeAway": "away",
+       "winner": false,
+       "team": {
+        "id": "154",
+        "location": "Vitesse",
+        "abbreviation": "VIT",
+        "displayName": "Vitesse",
+        "shortDisplayName": "Vitesse",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/154.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2020-11-16T15:55Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/154.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2020-11-16T15:57Z"
+         }
+        ]
+       }
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "addedClock": 0.0,
+      "displayClock": "0'",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 19th at 2:00 PM EST",
+       "shortDetail": "12/19 - 2:00 PM EST"
+      }
+     }
+    }
+   ],
+   "league": {
+    "id": "3933",
+    "alternateId": "105",
+    "name": "Dutch Keuken Kampioen Divisie",
+    "abbreviation": "Keuken Kampioen Divisie",
+    "shortName": "Keuken Kampioen Divisie",
+    "midsizeName": "NED.2",
+    "slug": "ned.2",
+    "isTournament": false
+   }
+  }
+ ]
+}

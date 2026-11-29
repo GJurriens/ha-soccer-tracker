@@ -1,0 +1,1341 @@
+{
+ "header": {
+  "id": "760472",
+  "uid": "s:600~l:606~e:760472",
+  "season": {
+   "year": 2026,
+   "current": true,
+   "type": 13802,
+   "name": "2026 FIFA World Cup, Group Stage"
+  },
+  "timeValid": true,
+  "competitions": [
+   {
+    "id": "760472",
+    "uid": "s:600~l:606~e:760472~c:760472",
+    "date": "2026-06-25T23:00Z",
+    "neutralSite": false,
+    "conferenceCompetition": false,
+    "boxscoreAvailable": true,
+    "commentaryAvailable": true,
+    "liveAvailable": false,
+    "onWatchESPN": false,
+    "recent": false,
+    "wallclockAvailable": true,
+    "boxscoreSource": "full",
+    "playByPlaySource": "full",
+    "competitors": [
+     {
+      "id": "659",
+      "uid": "s:600~t:659",
+      "order": 0,
+      "homeAway": "home",
+      "winner": false,
+      "advance": false,
+      "team": {
+       "id": "659",
+       "guid": "11090cca-6664-482e-ceb7-3b70b3297cc7",
+       "uid": "s:600~t:659",
+       "location": "Tunisia",
+       "name": "Tunisia",
+       "abbreviation": "TUN",
+       "displayName": "Tunisia",
+       "shortDisplayName": "Tunisia",
+       "color": "D20300",
+       "alternateColor": "ffffff",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2018-06-05T12:07Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/tun.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2018-06-05T12:06Z"
+        }
+       ],
+       "groups": {
+        "name": "FIFA World Cup"
+       },
+       "form": "DLDDL"
+      },
+      "score": "1",
+      "linescores": [
+       {
+        "displayValue": "0"
+       },
+       {
+        "displayValue": "1"
+       }
+      ],
+      "record": [
+       {
+        "type": "total",
+        "summary": "0-0-3",
+        "displayValue": "0-0-3"
+       },
+       {
+        "type": "points",
+        "summary": "0",
+        "displayValue": "0"
+       }
+      ],
+      "groups": {
+       "abbreviation": "Group F"
+      },
+      "possession": false
+     },
+     {
+      "id": "449",
+      "uid": "s:600~t:449",
+      "order": 1,
+      "homeAway": "away",
+      "winner": true,
+      "advance": true,
+      "team": {
+       "id": "449",
+       "guid": "6236b2ae-6d80-4bff-5c4f-3573ac94bec8",
+       "uid": "s:600~t:449",
+       "location": "Netherlands",
+       "name": "Netherlands",
+       "abbreviation": "NED",
+       "displayName": "Netherlands",
+       "shortDisplayName": "Netherlands",
+       "color": "fb5d00",
+       "alternateColor": "fb5d00",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2023-10-25T16:19Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/ned.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2023-10-25T16:22Z"
+        }
+       ],
+       "groups": {
+        "name": "FIFA World Cup"
+       },
+       "form": "LWWDW"
+      },
+      "score": "3",
+      "linescores": [
+       {
+        "displayValue": "2"
+       },
+       {
+        "displayValue": "1"
+       }
+      ],
+      "record": [
+       {
+        "type": "total",
+        "summary": "2-1-0",
+        "displayValue": "2-1-0"
+       },
+       {
+        "type": "points",
+        "summary": "7",
+        "displayValue": "7"
+       }
+      ],
+      "groups": {
+       "abbreviation": "Group F"
+      },
+      "possession": false
+     }
+    ],
+    "status": {
+     "type": {
+      "id": "28",
+      "name": "STATUS_FULL_TIME",
+      "state": "post",
+      "completed": true,
+      "description": "Full Time",
+      "detail": "FT",
+      "shortDetail": "FT"
+     }
+    },
+    "details": [
+     {
+      "clock": {
+       "value": 141.0,
+       "displayValue": "3'"
+      },
+      "scoringPlay": true,
+      "team": {
+       "id": "449",
+       "uid": "s:600~t:449",
+       "location": "Netherlands",
+       "name": "Netherlands",
+       "abbreviation": "NED",
+       "displayName": "Netherlands"
+      },
+      "participants": [
+       {
+        "athlete": {
+         "id": "209595",
+         "displayName": "Ellyes Skhiri",
+         "shortName": "E. Skhiri"
+        }
+       }
+      ],
+      "addedClock": {
+       "value": 0.0,
+       "displayValue": ""
+      },
+      "redCard": false,
+      "penaltyKick": false,
+      "ownGoal": true
+     },
+     {
+      "clock": {
+       "value": 384.0,
+       "displayValue": "7'"
+      },
+      "scoringPlay": true,
+      "team": {
+       "id": "449",
+       "uid": "s:600~t:449",
+       "location": "Netherlands",
+       "name": "Netherlands",
+       "abbreviation": "NED",
+       "displayName": "Netherlands"
+      },
+      "participants": [
+       {
+        "athlete": {
+         "id": "282229",
+         "displayName": "Brian Brobbey",
+         "shortName": "B. Brobbey"
+        }
+       },
+       {
+        "athlete": {
+         "id": "157892",
+         "displayName": "Virgil van Dijk",
+         "shortName": "V. van Dijk"
+        }
+       }
+      ],
+      "addedClock": {
+       "value": 0.0,
+       "displayValue": ""
+      },
+      "redCard": false,
+      "penaltyKick": false,
+      "ownGoal": false
+     },
+     {
+      "clock": {
+       "value": 3207.0,
+       "displayValue": "54'"
+      },
+      "scoringPlay": true,
+      "team": {
+       "id": "659",
+       "uid": "s:600~t:659",
+       "location": "Tunisia",
+       "name": "Tunisia",
+       "abbreviation": "TUN",
+       "displayName": "Tunisia"
+      },
+      "participants": [
+       {
+        "athlete": {
+         "id": "396085",
+         "displayName": "Hazem Mastouri",
+         "shortName": "H. Mastouri"
+        }
+       },
+       {
+        "athlete": {
+         "id": "300007",
+         "displayName": "Hannibal Mejbri",
+         "shortName": "H. Mejbri"
+        }
+       }
+      ],
+      "addedClock": {
+       "value": 0.0,
+       "displayValue": ""
+      },
+      "redCard": false,
+      "penaltyKick": false,
+      "ownGoal": false
+     },
+     {
+      "clock": {
+       "value": 3677.0,
+       "displayValue": "62'"
+      },
+      "scoringPlay": true,
+      "team": {
+       "id": "449",
+       "uid": "s:600~t:449",
+       "location": "Netherlands",
+       "name": "Netherlands",
+       "abbreviation": "NED",
+       "displayName": "Netherlands"
+      },
+      "participants": [
+       {
+        "athlete": {
+         "id": "282583",
+         "displayName": "Jan Paul van Hecke",
+         "shortName": "J. van Hecke"
+        }
+       },
+       {
+        "athlete": {
+         "id": "261328",
+         "displayName": "Tijjani Reijnders",
+         "shortName": "T. Reijnders"
+        }
+       }
+      ],
+      "addedClock": {
+       "value": 0.0,
+       "displayValue": ""
+      },
+      "redCard": false,
+      "penaltyKick": false,
+      "ownGoal": false
+     }
+    ],
+    "groups": {
+     "id": "6",
+     "name": "Group 6",
+     "abbreviation": "Group 6"
+    },
+    "isFinal": false,
+    "isThirdPlace": false,
+    "altGameNote": "FIFA World Cup, FIFA World Cup",
+    "boxscoreMinutes": false,
+    "shotMapAvailable": true
+   }
+  ],
+  "league": {
+   "id": "606",
+   "uid": "s:600~l:606",
+   "name": "FIFA World Cup",
+   "abbreviation": "FIFA World Cup",
+   "shortName": "FIFA World Cup",
+   "midsizeName": "FIFA.WORLD",
+   "slug": "fifa.world",
+   "isTournament": true,
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/leaguelogos/soccer/500/4.png",
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/4.png",
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  },
+  "linksv4": [
+   {
+    "rel": [
+     "summary",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/match/_/gameId/760472/netherlands-tunisia",
+    "text": "Gamecast",
+    "shortText": "Summary",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "recap",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/report/_/gameId/760472",
+    "text": "Recap",
+    "shortText": "Recap",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "teamstats",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/team-stats/_/gameId/760472",
+    "text": "Team Stats",
+    "shortText": "Team Stats",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "playerstats",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/player-stats/_/gameId/760472",
+    "text": "Player Stats",
+    "shortText": "Player Stats",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "commentary",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/commentary/_/gameId/760472",
+    "text": "Commentary",
+    "shortText": "Commentary",
+    "isExternal": false,
+    "isPremium": false
+   }
+  ]
+ },
+ "keyEvents": [
+  {
+   "id": "49610080",
+   "type": {
+    "id": "80",
+    "text": "Kickoff",
+    "type": "kickoff"
+   },
+   "text": "First Half begins.",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 0.0,
+    "displayValue": ""
+   },
+   "scoringPlay": false,
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-25T23:00:07Z",
+   "shootout": false
+  },
+  {
+   "id": "49610143",
+   "type": {
+    "id": "97",
+    "text": "Own Goal",
+    "type": "own-goal"
+   },
+   "text": "Own Goal by Ellyes Skhiri, Tunisia. Tunisia 0, Netherlands 1.",
+   "shortText": "Ellyes Skhiri Own Goal",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 141.0,
+    "displayValue": "3'"
+   },
+   "scoringPlay": true,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "209595",
+      "displayName": "Ellyes Skhiri"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-25T23:02:29Z",
+   "shootout": false,
+   "goalPositionY": 50.4,
+   "fieldPositionX": 95.4,
+   "fieldPositionY": 50.2,
+   "fieldPosition2X": 100.0,
+   "fieldPosition2Y": 50.4
+  },
+  {
+   "id": "49610259",
+   "type": {
+    "id": "70",
+    "text": "Goal",
+    "type": "goal"
+   },
+   "text": "Goal! Tunisia 0, Netherlands 2. Brian Brobbey (Netherlands) right footed shot from the centre of the box to the top right corner. Assisted by Virgil van Dijk with a headed pass following a set piece situation.",
+   "shortText": "Brian Brobbey Goal",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 384.0,
+    "displayValue": "7'"
+   },
+   "scoringPlay": true,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "282229",
+      "displayName": "Brian Brobbey"
+     }
+    },
+    {
+     "athlete": {
+      "id": "157892",
+      "displayName": "Virgil van Dijk"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-25T23:06:31Z",
+   "shootout": false,
+   "goalPositionY": 46.8,
+   "fieldPositionX": 93.8,
+   "fieldPositionY": 44.7,
+   "fieldPosition2X": 100.0,
+   "fieldPosition2Y": 46.8
+  },
+  {
+   "id": "49610757",
+   "type": {
+    "id": "129",
+    "text": "Start Delay",
+    "type": "start-delay"
+   },
+   "text": "Delay in match for a drinks break.",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 1361.0,
+    "displayValue": "23'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-25T23:22:47Z",
+   "shootout": false
+  },
+  {
+   "id": "49610754",
+   "type": {
+    "id": "129",
+    "text": "Start Delay",
+    "type": "start-delay"
+   },
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 1361.0,
+    "displayValue": "23'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "659",
+    "displayName": "Tunisia"
+   },
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-25T23:22:48Z",
+   "shootout": false
+  },
+  {
+   "id": "49610776",
+   "type": {
+    "id": "130",
+    "text": "End Delay",
+    "type": "end-delay"
+   },
+   "text": "Delay over. They are ready to continue.",
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 1503.0,
+    "displayValue": "26'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-25T23:25:10Z",
+   "shootout": false
+  },
+  {
+   "id": "49610775",
+   "type": {
+    "id": "130",
+    "text": "End Delay",
+    "type": "end-delay"
+   },
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 1503.0,
+    "displayValue": "26'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "659",
+    "displayName": "Tunisia"
+   },
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-25T23:25:10Z",
+   "shootout": false
+  },
+  {
+   "id": "49611701",
+   "type": {
+    "id": "81",
+    "text": "Halftime",
+    "type": "halftime"
+   },
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "value": 2700.0,
+    "displayValue": "45'+4'"
+   },
+   "scoringPlay": false,
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-25T23:48:12Z",
+   "shootout": false
+  },
+  {
+   "id": "49611911",
+   "type": {
+    "id": "82",
+    "text": "Start 2nd Half",
+    "type": "start-2nd-half"
+   },
+   "text": "Second Half begins Tunisia 0, Netherlands 2.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 2700.0,
+    "displayValue": "45'"
+   },
+   "scoringPlay": false,
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:04:23Z",
+   "shootout": false
+  },
+  {
+   "id": "49612363",
+   "type": {
+    "id": "137",
+    "text": "Goal - Header",
+    "type": "goal---header"
+   },
+   "text": "Goal! Tunisia 1, Netherlands 2. Hazem Mastouri (Tunisia) header from the centre of the box to the bottom left corner. Assisted by Hannibal Mejbri with a cross following a corner.",
+   "shortText": "Hazem Mastouri Goal - Header",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3207.0,
+    "displayValue": "54'"
+   },
+   "scoringPlay": true,
+   "team": {
+    "id": "659",
+    "displayName": "Tunisia"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "396085",
+      "displayName": "Hazem Mastouri"
+     }
+    },
+    {
+     "athlete": {
+      "id": "300007",
+      "displayName": "Hannibal Mejbri"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:12:50Z",
+   "shootout": false,
+   "goalPositionY": 54.0,
+   "fieldPositionX": 92.1,
+   "fieldPositionY": 49.7,
+   "fieldPosition2X": 100.0,
+   "fieldPosition2Y": 54.0
+  },
+  {
+   "id": "49612690",
+   "type": {
+    "id": "137",
+    "text": "Goal - Header",
+    "type": "goal---header"
+   },
+   "text": "Goal! Tunisia 1, Netherlands 3. Jan Paul van Hecke (Netherlands) header from the left side of the six yard box to the top right corner. Assisted by Tijjani Reijnders with a cross following a corner.",
+   "shortText": "Jan Paul van Hecke Goal - Header",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 3677.0,
+    "displayValue": "62'"
+   },
+   "scoringPlay": true,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "282583",
+      "displayName": "Jan Paul van Hecke"
+     }
+    },
+    {
+     "athlete": {
+      "id": "261328",
+      "displayName": "Tijjani Reijnders"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:20:41Z",
+   "shootout": false,
+   "goalPositionY": 45.9,
+   "fieldPositionX": 95.6,
+   "fieldPositionY": 60.1,
+   "fieldPosition2X": 100.0,
+   "fieldPosition2Y": 45.9
+  },
+  {
+   "id": "49612836",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Tunisia. Hadj Mahmoud replaces Rani Khedira.",
+   "shortText": "Mohamed Hadj Mahmoud Substitutio",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4012.0,
+    "displayValue": "67'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "659",
+    "displayName": "Tunisia"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "299861",
+      "displayName": "Mohamed Hadj Mahmoud"
+     }
+    },
+    {
+     "athlete": {
+      "id": "159152",
+      "displayName": "Rani Khedira"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:26:15Z",
+   "shootout": false
+  },
+  {
+   "id": "49612841",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Tunisia. Elias Achouri replaces Anis Ben Slimane.",
+   "shortText": "Elias Achouri Substitution",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4023.0,
+    "displayValue": "68'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "659",
+    "displayName": "Tunisia"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "324510",
+      "displayName": "Elias Achouri"
+     }
+    },
+    {
+     "athlete": {
+      "id": "302944",
+      "displayName": "Anis Slimane"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:26:27Z",
+   "shootout": false
+  },
+  {
+   "id": "49612843",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Tunisia. Mortadha Ben Ouanes replaces Mohamed Amine Ben Hmida.",
+   "shortText": "Mortadha Ben Ouanes Substitution",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4029.0,
+    "displayValue": "68'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "659",
+    "displayName": "Tunisia"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "273170",
+      "displayName": "Mortadha Ben Ouanes"
+     }
+    },
+    {
+     "athlete": {
+      "id": "296982",
+      "displayName": "Mohamed Amine Ben Hamida"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:26:32Z",
+   "shootout": false
+  },
+  {
+   "id": "49612875",
+   "type": {
+    "id": "129",
+    "text": "Start Delay",
+    "type": "start-delay"
+   },
+   "text": "Delay in match for a drinks break.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4102.0,
+    "displayValue": "69'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:27:45Z",
+   "shootout": false
+  },
+  {
+   "id": "49612874",
+   "type": {
+    "id": "129",
+    "text": "Start Delay",
+    "type": "start-delay"
+   },
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4102.0,
+    "displayValue": "69'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "659",
+    "displayName": "Tunisia"
+   },
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:27:46Z",
+   "shootout": false
+  },
+  {
+   "id": "49612885",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Netherlands. Teun Koopmeiners replaces Frenkie de Jong.",
+   "shortText": "Teun Koopmeiners Substitution",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4264.0,
+    "displayValue": "72'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "258968",
+      "displayName": "Teun Koopmeiners"
+     }
+    },
+    {
+     "athlete": {
+      "id": "219022",
+      "displayName": "Frenkie de Jong"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:30:28Z",
+   "shootout": false
+  },
+  {
+   "id": "49612886",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Netherlands. Justin Kluivert replaces Tijjani Reijnders.",
+   "shortText": "Justin Kluivert Substitution",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4273.0,
+    "displayValue": "72'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "245916",
+      "displayName": "Justin Kluivert"
+     }
+    },
+    {
+     "athlete": {
+      "id": "261328",
+      "displayName": "Tijjani Reijnders"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:30:36Z",
+   "shootout": false
+  },
+  {
+   "id": "49612887",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Netherlands. Crysencio Summerville replaces Donyell Malen.",
+   "shortText": "Crysencio Summerville Substituti",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4276.0,
+    "displayValue": "72'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "284792",
+      "displayName": "Crysencio Summerville"
+     }
+    },
+    {
+     "athlete": {
+      "id": "259481",
+      "displayName": "Donyell Malen"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:30:39Z",
+   "shootout": false
+  },
+  {
+   "id": "49612889",
+   "type": {
+    "id": "130",
+    "text": "End Delay",
+    "type": "end-delay"
+   },
+   "text": "Delay over. They are ready to continue.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4287.0,
+    "displayValue": "72'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:30:49Z",
+   "shootout": false
+  },
+  {
+   "id": "49612888",
+   "type": {
+    "id": "130",
+    "text": "End Delay",
+    "type": "end-delay"
+   },
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4287.0,
+    "displayValue": "72'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "659",
+    "displayName": "Tunisia"
+   },
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:30:50Z",
+   "shootout": false
+  },
+  {
+   "id": "49612984",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Tunisia. Firas Chaouat replaces Ismaël Gharbi.",
+   "shortText": "Firas Chaouat Substitution",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4464.0,
+    "displayValue": "75'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "659",
+    "displayName": "Tunisia"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "265207",
+      "displayName": "Firas Chaouat"
+     }
+    },
+    {
+     "athlete": {
+      "id": "317473",
+      "displayName": "Ismaël Gharbi"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:33:48Z",
+   "shootout": false
+  },
+  {
+   "id": "49613035",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Netherlands. Memphis Depay replaces Brian Brobbey.",
+   "shortText": "Memphis Depay Substitution",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4609.0,
+    "displayValue": "77'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "159255",
+      "displayName": "Memphis Depay"
+     }
+    },
+    {
+     "athlete": {
+      "id": "282229",
+      "displayName": "Brian Brobbey"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:36:13Z",
+   "shootout": false
+  },
+  {
+   "id": "49613261",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Netherlands. Noa Lang replaces Cody Gakpo.",
+   "shortText": "Noa Lang Substitution",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 4995.0,
+    "displayValue": "84'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "449",
+    "displayName": "Netherlands"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "255344",
+      "displayName": "Noa Lang"
+     }
+    },
+    {
+     "athlete": {
+      "id": "249524",
+      "displayName": "Cody Gakpo"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:42:39Z",
+   "shootout": false
+  },
+  {
+   "id": "49613501",
+   "type": {
+    "id": "76",
+    "text": "Substitution",
+    "type": "substitution"
+   },
+   "text": "Substitution, Tunisia. Sebastian Tounekti replaces Hazem Mastouri.",
+   "shortText": "Sebastian Tounekti Substitution",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 5377.0,
+    "displayValue": "90'"
+   },
+   "scoringPlay": false,
+   "team": {
+    "id": "659",
+    "displayName": "Tunisia"
+   },
+   "participants": [
+    {
+     "athlete": {
+      "id": "303702",
+      "displayName": "Sebastian Tounekti"
+     }
+    },
+    {
+     "athlete": {
+      "id": "396085",
+      "displayName": "Hazem Mastouri"
+     }
+    }
+   ],
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:49:00Z",
+   "shootout": false
+  },
+  {
+   "id": "49613786",
+   "type": {
+    "id": "83",
+    "text": "End Regular Time",
+    "type": "end-regular-time"
+   },
+   "text": "Second Half ends, Tunisia 1, Netherlands 3.",
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "value": 5400.0,
+    "displayValue": "90'+6'"
+   },
+   "scoringPlay": false,
+   "source": {
+    "id": "38",
+    "description": "SA.ENVOY"
+   },
+   "wallclock": "2026-06-26T00:54:36Z",
+   "shootout": false
+  }
+ ]
+}
