@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><defs><clipPath id="pitch"><rect x="20.48" y="20.48" width="471.04" height="471.04" rx="102.4"/></clipPath></defs><rect x="20.48" y="20.48" width="471.04" height="471.04" rx="102.4" fill="#1f8a4c"/>
+<rect x="98.99" y="20.48" width="78.51" height="471.04" fill="#239653" clip-path="url(#pitch)"/>
+<rect x="256.00" y="20.48" width="78.51" height="471.04" fill="#239653" clip-path="url(#pitch)"/>
+<rect x="413.01" y="20.48" width="78.51" height="471.04" fill="#239653" clip-path="url(#pitch)"/>
+<g fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="11.26">
+<rect x="56.32" y="56.32" width="399.36" height="399.36" rx="25.60"/>
+<line x1="256.0" y1="56.32" x2="256.0" y2="455.68"/>
+<circle cx="256.0" cy="256.0" r="102.40"/>
+</g>
+<clipPath id="bc"><circle cx="256.0" cy="256.0" r="130.56"/></clipPath>
+<circle cx="256.0" cy="256.0" r="130.56" fill="#ffffff"/>
+<g clip-path="url(#bc)">
+<polygon points="256.00,209.00 300.70,241.48 283.63,294.03 228.37,294.03 211.30,241.48" fill="#1b1f23"/>
+<line x1="256.00" y1="209.00" x2="256.00" y2="128.05" stroke="#1b1f23" stroke-width="9.14" stroke-linecap="round"/>
+<polygon points="281.32,84.06 296.98,132.23 256.00,162.00 215.02,132.23 230.68,84.06" fill="#1b1f23"/>
+<line x1="300.70" y1="241.48" x2="377.69" y2="216.46" stroke="#1b1f23" stroke-width="9.14" stroke-linecap="round"/>
+<polygon points="427.35,226.95 386.38,256.72 345.40,226.95 361.05,178.78 411.70,178.78" fill="#1b1f23"/>
+<line x1="283.63" y1="294.03" x2="331.21" y2="359.51" stroke="#1b1f23" stroke-width="9.14" stroke-linecap="round"/>
+<polygon points="336.58,409.99 295.60,380.22 311.25,332.05 361.90,332.05 377.55,380.22" fill="#1b1f23"/>
+<line x1="228.37" y1="294.03" x2="180.79" y2="359.51" stroke="#1b1f23" stroke-width="9.14" stroke-linecap="round"/>
+<polygon points="134.45,380.22 150.10,332.05 200.75,332.05 216.40,380.22 175.42,409.99" fill="#1b1f23"/>
+<line x1="211.30" y1="241.48" x2="134.31" y2="216.46" stroke="#1b1f23" stroke-width="9.14" stroke-linecap="round"/>
+<polygon points="100.30,178.78 150.95,178.78 166.60,226.95 125.62,256.72 84.65,226.95" fill="#1b1f23"/>
+</g>
+<circle cx="256.0" cy="256.0" r="125.99040000000001" fill="none" stroke="#1b1f23" stroke-width="9.14"/>
+<circle cx="404.48" cy="107.52" r="43.52" fill="#e53935" stroke="#ffffff" stroke-width="12.80"/></svg>

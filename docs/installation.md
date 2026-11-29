@@ -1,11 +1,22 @@
 # Installation
 
-## Option 1: HACS (custom repository)
+## Option 1: Marketplace (recommended)
 
-1. In Home Assistant open **HACS → ⋮ → Custom repositories**.
-2. Add `https://github.com/GJurriens/ha-soccer-tracker` with type **Integration**.
-3. Search for **Soccer Tracker**, open it and select **Download**.
+Home Assistant 2026.11 and later include the **Marketplace** (formerly HACS). Soccer
+Tracker is not in the Marketplace catalog yet, so add it from its GitHub link:
+
+1. Go to **Settings → Marketplace** and select **Add from link** (upper right).
+2. Enter `GJurriens/ha-soccer-tracker` (or the full GitHub URL) and select **Add**.
+   If asked for a type, choose **Integration** and select **Add** again.
+   Adding a repository from a link needs a GitHub connection; the Marketplace asks
+   you to sign in to GitHub the first time.
+3. Open **Soccer Tracker** and install it.
 4. Restart Home Assistant.
+
+Updates appear in the Marketplace and as an update entity, like other updates.
+
+On Home Assistant before 2026.11 with HACS installed separately, use
+**HACS → ⋮ → Custom repositories** with type **Integration** instead.
 
 ## Option 2: Manual
 
@@ -39,8 +50,8 @@ from RapidAPI are not supported.
 
 1. Go to **Settings → Devices & services → Soccer Tracker**.
 2. Open the ⋮ menu of the entry and select **Delete**.
-3. To remove the files too, delete `custom_components/soccer_tracker` (or remove it in
-   HACS) and restart Home Assistant.
+3. To remove the files too, delete `custom_components/soccer_tracker` (or uninstall it
+   in the Marketplace) and restart Home Assistant.
 
 All entities, devices and the stored settings (including an API key) are removed. Automations that use the
 integration's events stay, but no longer trigger.

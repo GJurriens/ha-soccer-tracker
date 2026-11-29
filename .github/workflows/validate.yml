@@ -13,7 +13,8 @@ permissions:
 
 jobs:
   hacs:
-    name: HACS validation
+    # The Marketplace (formerly HACS) still uses hacs.json and these checks.
+    name: Marketplace (HACS) validation
     runs-on: ubuntu-latest
     steps:
       - uses: hacs/action@main

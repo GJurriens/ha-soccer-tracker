@@ -24,6 +24,8 @@ custom_components/soccer_tracker/
   translations/      UI translations (en.json = copy of strings.json)
   messages/          generated-text catalogues per language
   icons.json         entity icons
+  brand/             integration icon and logo (PNG, light/dark, @2x); source
+                     drawing in docs/images/icon.svg
   frontend/soccer-tracker-card.js  dashboard cards (plain JS, no build step); served at
                      /soccer_tracker/soccer-tracker-card.js and loaded via add_extra_js_url
 docs/                user and developer documentation

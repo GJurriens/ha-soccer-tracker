@@ -1,5 +1,5 @@
 # Two-way sync between this Forgejo repository and the public GitHub repository
-# (used by HACS). Only fast-forwards are pushed: `main` moves to whichever side is
+# (used by the Home Assistant Marketplace). Only fast-forwards are pushed: `main` moves to whichever side is
 # ahead, and tags that exist on one side only are copied to the other. Nothing is
 # ever force-pushed or deleted; if `main` has diverged the job fails and the
 # branches must be merged by hand.

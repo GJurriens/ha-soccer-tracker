@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="custom_components/soccer_tracker/brand/dark_logo@2x.png">
+  <img alt="Soccer Tracker" src="custom_components/soccer_tracker/brand/logo@2x.png" height="96">
+</picture>
+
 # Soccer Tracker for Home Assistant
 
 Follow your favourite football (soccer) clubs and national teams in Home Assistant:
@@ -21,7 +26,8 @@ Data comes from **ESPN** (free, no account needed; default) or
 
 ## Quick start
 
-1. Install the integration ([installation](docs/installation.md)).
+1. Install the integration from the Home Assistant Marketplace (formerly HACS)
+   ([installation](docs/installation.md)).
 2. Go to **Settings → Devices & services → Add integration → Soccer Tracker**.
 3. Choose the data source (ESPN needs nothing else), a language and the live
    update interval.

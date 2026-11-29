@@ -6,6 +6,15 @@ All notable changes are listed here. The format is based on
 
 ## [Unreleased]
 
+### Added
+
+- Integration icon and logo (light and dark), shipped in the integration's `brand/`
+  folder so Home Assistant shows it without an entry in the central brands repository.
+
+### Changed
+
+- Installation docs use the Home Assistant Marketplace (formerly HACS).
+
 ### Fixed
 
 - Dashboard cards now fill whole rows in the sections view instead of leaving an
