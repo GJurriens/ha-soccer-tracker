@@ -57,3 +57,7 @@ Each team becomes a device with these entities (Feyenoord shown as an example):
 ## Status
 
 Version 0.3.0 is a development release. See the [changelog](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE)
