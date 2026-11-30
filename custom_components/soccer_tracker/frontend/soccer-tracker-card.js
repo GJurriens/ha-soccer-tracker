@@ -9,7 +9,7 @@
  * reserved, so the dashboard layout doesn't jump.
  */
 
-const VERSION = "0.3.0";
+const VERSION = "0.4.0";
 const DOMAIN = "soccer_tracker";
 const LIVE_STATES = new Set([
   "first_half", "half_time", "second_half", "extra_time", "break_time",

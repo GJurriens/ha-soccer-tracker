@@ -6,6 +6,12 @@ All notable changes are listed here. The format is based on
 
 ## [Unreleased]
 
+### Planned
+
+- Line-ups before kick-off.
+
+## [0.4.0] - 2026-11-30
+
 ### Added
 
 - Integration icon and logo (light and dark), shipped in the integration's `brand/`
@@ -20,10 +26,6 @@ All notable changes are listed here. The format is based on
 - Dashboard cards now fill whole rows in the sections view instead of leaving an
   empty band below the card; the leftover space shows extra event or table rows.
 - Match card: the kick-off time is no longer cut off by a long stadium name.
-
-### Planned
-
-- Line-ups before kick-off.
 
 ## [0.3.0] - 2026-11-29
 
